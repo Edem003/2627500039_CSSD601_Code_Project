@@ -1,0 +1,1 @@
+The public KDDTrain+.txt and KDDTest+.txt files are downloaded by Question 9 when internet access is available. Source: https://www.unb.ca/cic/datasets/nsl.html. Mirror: https://github.com/defcom17/NSL_KDD.

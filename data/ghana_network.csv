@@ -1,0 +1,61 @@
+source_id,source,target_id,target,synthetic_cost
+0,Accra,1,Tema,81
+0,Accra,7,Hohoe,129
+0,Accra,8,Sunyani,118
+0,Accra,12,Bolgatanga,76
+0,Accra,16,Yendi,89
+0,Accra,19,Obuasi,106
+1,Tema,2,Koforidua,146
+1,Tema,11,Wa,91
+1,Tema,15,Bawku,134
+1,Tema,16,Yendi,150
+2,Koforidua,3,Kumasi,136
+2,Koforidua,6,Ho,11
+2,Koforidua,19,Obuasi,114
+3,Kumasi,4,Cape Coast,65
+3,Kumasi,7,Hohoe,126
+3,Kumasi,8,Sunyani,87
+3,Kumasi,9,Techiman,138
+3,Kumasi,14,Tamale North,84
+4,Cape Coast,5,Takoradi,13
+4,Cape Coast,6,Ho,22
+4,Cape Coast,7,Hohoe,118
+4,Cape Coast,8,Sunyani,118
+4,Cape Coast,9,Techiman,26
+4,Cape Coast,14,Tamale North,92
+4,Cape Coast,19,Obuasi,73
+5,Takoradi,6,Ho,97
+5,Takoradi,11,Wa,48
+5,Takoradi,18,Nkawkaw,124
+6,Ho,7,Hohoe,98
+6,Ho,8,Sunyani,132
+6,Ho,9,Techiman,22
+6,Ho,11,Wa,83
+6,Ho,14,Tamale North,107
+6,Ho,19,Obuasi,36
+7,Hohoe,8,Sunyani,146
+7,Hohoe,9,Techiman,82
+8,Sunyani,9,Techiman,88
+8,Sunyani,19,Obuasi,150
+9,Techiman,10,Tamale,145
+9,Techiman,18,Nkawkaw,89
+10,Tamale,11,Wa,15
+10,Tamale,13,Navrongo,78
+10,Tamale,15,Bawku,106
+10,Tamale,16,Yendi,92
+10,Tamale,17,Kintampo,114
+11,Wa,12,Bolgatanga,74
+11,Wa,16,Yendi,103
+11,Wa,19,Obuasi,36
+12,Bolgatanga,13,Navrongo,125
+12,Bolgatanga,18,Nkawkaw,130
+13,Navrongo,14,Tamale North,29
+13,Navrongo,15,Bawku,75
+14,Tamale North,15,Bawku,137
+14,Tamale North,17,Kintampo,51
+15,Bawku,16,Yendi,133
+15,Bawku,18,Nkawkaw,121
+16,Yendi,17,Kintampo,111
+16,Yendi,19,Obuasi,56
+17,Kintampo,18,Nkawkaw,124
+18,Nkawkaw,19,Obuasi,137
